@@ -9,7 +9,7 @@ This is the **static** version of the site. The database version, with the admin
 - `index.html`: home page
 - `blog.html`: list of all posts
 - `tags.html`: posts grouped by tag
-- `_layouts/`, `_includes/`, `assets/css/style.css`: templates and styling
+- `_layouts/`, `_includes/`, `assets/css/site.css`: templates and styling
 - `_config.yml`: site settings, including `formspree_id` for the contact form
 
 ## Contact form (Formspree)

@@ -1,0 +1,46 @@
+---
+layout: default
+title: "The Homoeopathic Recorder: 28 editions"
+summary: "All 28 scanned annual editions of The Homoeopathic Recorder (1889–1922), each as its own PDF."
+permalink: /resources/homoeopathic-recorder/
+---
+{%- assign item = "the-homeopathic-recorder-original" -%}
+{%- assign dir = "TheHomeoRecorder_ORIGINAL" -%}
+<article class="post">
+  <p class="crumb"><a href="{{ '/blog/resources-from-my-internet-archive/' | relative_url }}">← Resources</a></p>
+  <header class="post-head">
+    <span class="label label-historical">Historical text</span>
+    <h1>The Homoeopathic Recorder: {{ site.data.recorder.size }} editions</h1>
+    <p class="meta">Boericke &amp; Tafel · {{ site.data.recorder.first.years }} to {{ site.data.recorder.last.years }}</p>
+  </header>
+
+  <div class="prose">
+    <p>These are original scans of <em>The Homoeopathic Recorder</em>, an American homoeopathic periodical, from my Internet Archive upload. Each card is one edition, ordered by year. Tap a card to read it online, or use <strong>Download</strong> to save that PDF. Most files are 100 to 300 MB, so on a phone it's often easier to read online.</p>
+    <p class="hint">Some years are not in the set: 1902, 1908, 1918 and 1919.</p>
+
+    <div class="res-grid rec-grid">
+    {%- for e in site.data.recorder -%}
+      {%- assign enc = e.base | uri_escape -%}
+      <article class="res-card">
+        <div class="res-frame">
+          <img src="https://archive.org/download/{{ item }}/{{ dir }}/{{ enc }}_jp2.zip/{{ enc }}_jp2%2F{{ enc }}_0000.jp2&amp;ext=jpg" alt="" loading="lazy" width="300" height="400">
+          <span class="rec-year" aria-hidden="true">{{ e.years }}</span>
+        </div>
+        <div class="res-body">
+          <p class="res-by">Edition {{ forloop.index }} of {{ forloop.length }}</p>
+          <h3><a class="res-main" href="https://archive.org/details/{{ item }}/{{ dir }}/{{ enc }}.pdf">The Homoeopathic Recorder, {{ e.years }}</a></h3>
+          <div class="res-foot">
+            <a class="res-btn" href="https://archive.org/download/{{ item }}/{{ dir }}/{{ enc }}.pdf" aria-label="Download The Homoeopathic Recorder {{ e.years }} PDF ({{ e.size }})">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              Download
+            </a>
+            <span class="res-size">PDF · {{ e.size }}</span>
+          </div>
+        </div>
+      </article>
+    {%- endfor -%}
+    </div>
+
+    <p>All editions together, as one RAR archive (6.4 GB), are on the <a href="https://archive.org/details/{{ item }}">Internet Archive item page</a>.</p>
+  </div>
+</article>

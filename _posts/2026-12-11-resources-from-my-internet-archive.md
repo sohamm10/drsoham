@@ -8,6 +8,18 @@ tags: [resources, journals, case-taking]
 
 These are the files I've uploaded to my Internet Archive account, [archive.org/details/@sohammaity](https://archive.org/details/@sohammaity). Tap a card to open its page on the Internet Archive, where you'll find other formats and, for the Recorder, single-year PDFs. Use the **Download** button to get the main file directly.
 
+<article class="res-feature">
+  <div class="res-frame">
+    <img src="https://archive.org/download/the-homeopathic-recorder-original/TheHomeoRecorder_ORIGINAL/1889-1891_The_Homoeopathic_Recorder_jp2.zip/1889-1891_The_Homoeopathic_Recorder_jp2%2F1889-1891_The_Homoeopathic_Recorder_0000.jp2&amp;ext=jpg" alt="" loading="lazy" width="300" height="400">
+  </div>
+  <div class="res-body">
+    <p class="res-by">Boericke &amp; Tafel · 1889–1922</p>
+    <h3><a class="res-main" href="{{ '/resources/homoeopathic-recorder/' | relative_url }}">The Homoeopathic Recorder ({{ site.data.recorder.size }} editions)</a></h3>
+    <p class="res-desc">Every scanned edition as its own PDF, ordered by year, with a cover, a reader link and a download for each.</p>
+    <span class="res-cta" aria-hidden="true">Browse all editions →</span>
+  </div>
+</article>
+
 <div class="res-grid">
 {% for r in site.data.resources %}
   <article class="res-card">

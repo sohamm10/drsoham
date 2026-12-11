@@ -17,7 +17,7 @@
       if (t && t !== 'clinic' && ok.indexOf(t) > -1) document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {% feed_meta %}
 </head>
 <body>
@@ -33,7 +33,10 @@
       </a>
       <nav class="side-nav" aria-label="Main">
         <a href="{{ '/' | relative_url }}#about"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-        <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a>
+        {%- assign res_url = '/blog/resources-from-my-internet-archive/' -%}
+        {%- assign on_res = false -%}{%- if page.url == res_url or page.url == '/resources/homoeopathic-recorder/' -%}{%- assign on_res = true -%}{%- endif %}
+        <a href="{{ '/blog/' | relative_url }}"{% if on_res == false %}{% if page.url == '/blog/' or page.layout == 'post' %} aria-current="page"{% endif %}{% endif %}>Blog</a>
+        <a href="{{ res_url | relative_url }}"{% if on_res %} aria-current="page"{% endif %}>Resources</a>
         <a href="{{ '/tags/' | relative_url }}"{% if page.url == '/tags/' %} aria-current="page"{% endif %}>Tags</a>
         <a href="{{ '/' | relative_url }}#contact">Contact</a>
       </nav>
@@ -63,10 +66,34 @@
       <p class="side-foot">{{ p.clinic_name }}<br>{{ p.languages | join: ' · ' }}</p>
     </aside>
 
-    <main class="content" id="main">
+    <main class="content" id="main" tabindex="-1">
       {{ content }}
       <footer class="site-foot">© {{ p.name }} · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer>
     </main>
   </div>
+
+  <a class="to-top" href="#main" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+  <script>
+    (function () {
+      var root = document.documentElement, btn = document.querySelector('.to-top');
+      function update() {
+        var y = window.scrollY || window.pageYOffset;
+        // shrink with a little hysteresis so the bar doesn't flicker near the threshold
+        if (y > 80) root.classList.add('is-scrolled'); else if (y < 30) root.classList.remove('is-scrolled');
+        root.classList.toggle('show-top', y > 500);
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('pageshow', update);
+      update();
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        document.getElementById('main').focus({ preventScroll: true });
+      });
+    })();
+  </script>
 </body>
 </html>
