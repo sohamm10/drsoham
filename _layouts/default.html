@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title and page.url != '/' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <script>
+    (function () {
+      var ok = ['clinic', 'typewriter', 'newspaper', 'apothecary', 'deco', 'victorian', 'library', 'botanical', 'noir'];
+      var t = null;
+      try {
+        var q = new URLSearchParams(location.search).get('theme');
+        if (q && ok.indexOf(q) > -1) { t = q; localStorage.setItem('drsoham-theme', q); }
+        if (!t) t = localStorage.getItem('drsoham-theme');
+      } catch (e) {}
+      if (t && t !== 'clinic' && ok.indexOf(t) > -1) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% feed_meta %}
 </head>
@@ -25,6 +37,29 @@
         <a href="{{ '/tags/' | relative_url }}"{% if page.url == '/tags/' %} aria-current="page"{% endif %}>Tags</a>
         <a href="{{ '/' | relative_url }}#contact">Contact</a>
       </nav>
+      <label class="theme-picker">Theme
+        <select id="themeSelect" aria-label="Choose a theme">
+          <option value="clinic">Clinic (default)</option>
+          <option value="typewriter">Old Paper &amp; Typewriter</option>
+          <option value="newspaper">Old Newspaper</option>
+          <option value="apothecary">Sepia Apothecary</option>
+          <option value="deco">Art Deco</option>
+          <option value="victorian">Victorian</option>
+          <option value="library">Old Library</option>
+          <option value="botanical">Botanical Print</option>
+          <option value="noir">Film Noir</option>
+        </select>
+      </label>
+      <script>
+        (function () {
+          var s = document.getElementById('themeSelect'), root = document.documentElement;
+          s.value = root.getAttribute('data-theme') || 'clinic';
+          s.addEventListener('change', function () {
+            if (s.value === 'clinic') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', s.value);
+            try { localStorage.setItem('drsoham-theme', s.value); } catch (e) {}
+          });
+        })();
+      </script>
       <p class="side-foot">{{ p.clinic_name }}<br>{{ p.languages | join: ' · ' }}</p>
     </aside>
 

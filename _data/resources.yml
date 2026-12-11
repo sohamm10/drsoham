@@ -1,0 +1,45 @@
+# Items from https://archive.org/details/@sohammaity shown on the Resources post.
+# One entry per upload. "file" is the main file inside the item; size is shown on the button.
+# (The "Code Complete 2nd Edition" upload is deliberately left out.)
+
+- id: the-homeopathic-recorder-original
+  title: "The Homoeopathic Recorder: original volumes (1889–1922)"
+  author: "Boericke & Tafel"
+  description: "High-quality scans of The Homoeopathic Recorder, an American homoeopathic periodical. Download the whole set as one RAR archive, or pick single years as PDFs on the item page."
+  file: "TheHomeoRecorder_ORIGINAL.rar"
+  file_label: "RAR, all volumes · 6.4 GB"
+
+- id: ijrh-archive_202610
+  title: "IJRH: Indian Journal of Research in Homoeopathy archive (to 2026)"
+  author: "ijrh.org"
+  description: "An archive of the freely available issues of the Indian Journal of Research in Homoeopathy, in one RAR file."
+  file: "IJRH_Archive.rar"
+  file_label: "RAR · 3.8 GB"
+
+- id: case-taking-format
+  title: "Case Taking Format in Homoeopathy (English)"
+  author: "Dr. Soham Maity & Dr. Nirmal Kumar Maity"
+  description: "A homoeopathic case-taking format in English, for recording a patient's case in an organised way."
+  file: "case taking format.pdf"
+  file_label: "PDF · 1.6 MB"
+
+- id: homoeopathycaserecordbengaliformat
+  title: "Case Taking Format in Homoeopathy (Bengali)"
+  author: "Dr. Soham Maity (BHMS) & Dr. Nirmal Kr. Maity (DMS)"
+  description: "A Bengali case-taking format, made to help homoeopaths take a case properly in Bengali."
+  file: "bengaliformat.pdf"
+  file_label: "PDF · 1.0 MB"
+
+- id: acutehomoeopathy
+  title: "Acute Disease and Homoeopathy"
+  author: "Dr. Nirmal Kr. Maity"
+  description: "An article about acute disease and homoeopathy."
+  file: "acutehomoeopathy.pdf"
+  file_label: "PDF · 210 KB"
+
+- id: pneumonia_202105
+  title: "Pneumonia, by Borland"
+  author: "Borland"
+  description: "A text about pneumonia by Borland."
+  file: "pneumonia.pdf"
+  file_label: "PDF · 170 KB"
