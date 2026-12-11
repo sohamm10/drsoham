@@ -1,0 +1,116 @@
+# Sveltia CMS configuration for Dr. Soham Maity's site (sohamm10/drsoham).
+# No tokens or secrets live here. Each editor signs in with their own GitHub token,
+# so only people with write access to the repository can save changes.
+
+backend:
+  name: github
+  repo: sohamm10/drsoham
+  branch: main
+
+# Changes are committed straight to main (no drafts/pull requests).
+publish_mode: simple
+
+site_url: https://sohamm10.github.io/drsoham
+display_url: https://sohamm10.github.io/drsoham
+
+# Uploaded images: stored in the repo here, and linked from posts with the /drsoham/ prefix.
+media_folder: assets/images/uploads
+public_folder: /drsoham/assets/images/uploads
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Post
+    folder: _posts
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{fields.slug}}"
+    preview_path: "blog/{{fields.slug}}/"
+    summary: "{{title}} ({{year}}-{{month}}-{{day}})"
+    sortable_fields: [date, title]
+    fields:
+      - { name: layout, widget: hidden, default: post }
+      - { name: title, label: Title, widget: string }
+      - name: slug
+        label: Web address (slug)
+        widget: string
+        hint: "Lowercase letters, numbers and hyphens, e.g. life-of-samuel-hahnemann. It becomes the post's web address."
+        pattern: ['^[a-z0-9]+(?:-[a-z0-9]+)*$', "Use lowercase letters, numbers and hyphens only"]
+      - { name: summary, label: Summary (shown in post lists), widget: text, required: false }
+      - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DD HH:mm:ss ZZ" }
+      - name: label
+        label: Label
+        widget: select
+        required: false
+        options:
+          - { label: "Sample post", value: sample }
+          - { label: "Historical text", value: historical }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - { name: cover, label: Cover image (optional), widget: image, required: false }
+      - name: source
+        label: Source (for historical posts)
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: title, label: Source title, widget: string, required: false }
+          - { name: author, label: Author, widget: string, required: false }
+          - { name: year, label: Year, widget: string, required: false }
+          - { name: url, label: Link (e.g. Internet Archive), widget: string, required: false }
+      - name: body
+        label: Body
+        widget: markdown
+        hint: "The Resources post contains HTML cards; edit its cards under Site data → Resource cards instead."
+
+  - name: data
+    label: Site data
+    files:
+      - name: profile
+        label: Home page and profile
+        file: _data/profile.yml
+        fields:
+          - { name: name, label: Name, widget: string }
+          - { name: initials, label: Initials (fallback text), widget: string }
+          - { name: tagline, label: Tagline parts (first is the BHMS badge), widget: list }
+          - { name: about, label: About, widget: markdown }
+          - { name: clinic_name, label: Clinic name, widget: string }
+          - { name: clinic, label: Clinic, widget: markdown }
+          - { name: research, label: Research, widget: markdown }
+          - { name: languages, label: Languages, widget: list }
+          - name: contact
+            label: Contact (leave empty to show a placeholder)
+            widget: object
+            fields:
+              - { name: phone, label: Phone, widget: string, required: false }
+              - { name: email, label: Email, widget: string, required: false }
+              - { name: address, label: Clinic address, widget: string, required: false }
+
+      - name: resources
+        label: Resource cards (Resources page)
+        file: _data/resources.yml
+        fields:
+          - name: items
+            label: Cards
+            widget: list
+            root: true
+            summary: "{{fields.title}}"
+            fields:
+              - { name: id, label: Internet Archive identifier, widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: author, label: Author, widget: string }
+              - { name: description, label: Description, widget: text }
+              - { name: file, label: Main file name inside the item, widget: string }
+              - { name: file_label, label: "Size label, e.g. PDF · 1.6 MB", widget: string }
+
+      - name: recorder
+        label: Homoeopathic Recorder editions
+        file: _data/recorder.yml
+        fields:
+          - name: editions
+            label: Editions (in year order)
+            widget: list
+            root: true
+            summary: "{{fields.years}}"
+            fields:
+              - { name: years, label: Year(s), widget: string }
+              - { name: base, label: PDF file name without .pdf, widget: string }
+              - { name: size, label: "Size, e.g. 245 MB", widget: string }

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Inside an early 1900s materia medica"
+slug: inside-an-early-1900s-materia-medica
 summary: "How William Boericke described the aim of his Pocket Manual of Homoeopathic Materia Medica."
 date: 2026-12-11 10:20:00 +0530
 label: historical

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The life of James Tyler Kent (1849–1916)"
+slug: life-of-james-tyler-kent
 summary: "The American physician, teacher and editor behind Kent's Repertory, with sources."
 date: 2026-12-11 12:00:00 +0530
 label: historical

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The life of Samuel Hahnemann (1755–1843)"
+slug: life-of-samuel-hahnemann
 summary: "From Meissen to Paris: the life of the German physician who created homoeopathy, with sources."
 date: 2026-12-11 11:00:00 +0530
 label: historical

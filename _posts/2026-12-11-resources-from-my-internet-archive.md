@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Resources from my Internet Archive"
+slug: resources-from-my-internet-archive
 summary: "Journals, case-taking formats and articles I've uploaded to the Internet Archive, free to download."
 date: 2026-12-11 15:00:00 +0530
 tags: [resources, journals, case-taking]

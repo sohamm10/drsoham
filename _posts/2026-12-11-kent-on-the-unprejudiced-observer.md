@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Kent on \"the unprejudiced observer\""
+slug: kent-on-the-unprejudiced-observer
 summary: "James Tyler Kent's lecture on observing a patient carefully before drawing conclusions."
 date: 2026-12-11 10:10:00 +0530
 label: historical

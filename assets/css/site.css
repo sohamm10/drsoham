@@ -433,3 +433,7 @@ html[data-rs-contrast] {
 html[data-rs-contrast] a { text-decoration: underline; }
 html[data-rs-contrast][data-paper] .rs-read { --p-ink: #000; --p-muted: #1f1f1f; --p-accent: #003d8a; --p-line: #4d4d4d; }
 .post-grid { grid-template-columns: minmax(0, 1fr); }
+
+/* Optional cover image on posts (set from the CMS) */
+.cover { margin: 0 0 1.6rem; }
+.cover img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; border-radius: 8px; box-shadow: 0 8px 22px -12px rgba(0,0,0,.35); }

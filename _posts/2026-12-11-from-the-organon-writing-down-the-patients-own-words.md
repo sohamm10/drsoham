@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From the Organon: writing down the patient's own words"
+slug: from-the-organon-writing-down-the-patients-own-words
 summary: "Hahnemann's instructions on listening carefully and recording a case in the patient's own words."
 date: 2026-12-11 10:00:00 +0530
 label: historical

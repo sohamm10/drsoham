@@ -12,6 +12,8 @@ layout: default
     </p>
   </header>
 
+  {% if page.cover %}<figure class="cover"><img src="{{ page.cover }}" alt="" loading="lazy"></figure>{% endif %}
+
   {% if page.label == 'historical' %}
   <p class="note">This post quotes a historical text and summarises it. It is shared for its history, not as medical advice.</p>
   {% endif %}

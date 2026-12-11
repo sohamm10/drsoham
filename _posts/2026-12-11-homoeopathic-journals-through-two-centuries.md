@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Homoeopathic journals through two centuries"
+slug: homoeopathic-journals-through-two-centuries
 summary: "A short guide to the periodicals of homoeopathy, from 1820s Leipzig to today, with scans you can read."
 date: 2026-12-11 14:00:00 +0530
 label: historical

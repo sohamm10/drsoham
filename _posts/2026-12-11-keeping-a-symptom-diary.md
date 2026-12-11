@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Keeping a symptom diary"
+slug: keeping-a-symptom-diary
 summary: "Why a simple daily note about how you feel can make appointments easier."
 date: 2026-12-11 09:20:00 +0530
 label: sample

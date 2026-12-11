@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The life of Clemens von Bönninghausen (1785–1864)"
+slug: life-of-clemens-von-boenninghausen
 summary: "Lawyer, botanist and close associate of Hahnemann, known for his Therapeutic Pocketbook."
 date: 2026-12-11 13:00:00 +0530
 label: historical

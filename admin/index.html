@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dr. Soham Maity · Site editor (CMS)</title>
+  </head>
+  <body>
+    <!-- Sveltia CMS: runs entirely in the browser. Sign in with a GitHub token; edits commit to sohamm10/drsoham. -->
+    <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+    <script>
+      CMS.registerPreviewStyle(
+        "body{font-family:'Segoe UI',system-ui,sans-serif;font-size:17px;line-height:1.65;color:#17201f;background:#fff;}" +
+        "h1,h2,h3{line-height:1.25;color:#17201f;} a{color:#0b6b5d;}" +
+        "blockquote{margin:1.2rem 0;padding:.9rem 1.2rem;border-left:4px solid #9a4622;background:#fbece4;font-family:Georgia,serif;font-style:italic;}" +
+        "img{max-width:100%;height:auto;}",
+        { raw: true }
+      );
+    </script>
+  </body>
+</html>

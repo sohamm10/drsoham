@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Simple daily habits for everyday wellbeing"
+slug: simple-daily-habits-for-everyday-wellbeing
 summary: "Small, ordinary routines that many people find help them feel more settled day to day."
 date: 2026-12-11 09:10:00 +0530
 label: sample

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "What to expect at your first consultation"
+slug: what-to-expect-at-your-first-consultation
 summary: "A short guide to how a first visit usually goes and how to prepare for it."
 date: 2026-12-11 09:00:00 +0530
 label: sample
