@@ -18,6 +18,9 @@
     })();
   </script>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   {% feed_meta %}
 </head>
 <body>
@@ -25,10 +28,10 @@
   <div class="layout">
     <aside class="side">
       <a class="brand" href="{{ '/' | relative_url }}">
-        <span class="mark" aria-hidden="true">{{ p.initials }}</span>
+        <span class="mark" aria-hidden="true">{% include seal.svg %}</span>
         <span class="brand-text">
           <span class="brand-name">{{ p.name }}</span>
-          <span class="brand-tag">{{ p.tagline | join: ' · ' }}</span>
+          <span class="brand-tag">{% for part in p.tagline %}{% if part == 'BHMS' %}<span class="cred">{{ part }}</span>{% else %}<span class="role">{{ part }}</span>{% endif %}{% endfor %}</span>
         </span>
       </a>
       <nav class="side-nav" aria-label="Main">
