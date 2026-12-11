@@ -25,7 +25,7 @@ collections:
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{fields.slug}}"
     preview_path: "blog/{{fields.slug}}/"
-    summary: "{{title}} ({{year}}-{{month}}-{{day}})"
+    summary: "{{title}} · {{date | date('YYYY-MM-DD')}}"
     sortable_fields: [date, title]
     fields:
       - { name: layout, widget: hidden, default: post }
