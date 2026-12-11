@@ -1,0 +1,29 @@
+# Static (GitHub Pages / Jekyll) version of Dr. Soham Maity's site.
+# The database version lives in ../site-database and is separate.
+
+title: "Dr. Soham Maity"
+description: "Registered homoeopathic doctor in India (BHMS). Dwijendra Homeo Clinic."
+lang: en
+
+# If you publish at https://<user>.github.io/<repo>/, set baseurl to "/<repo>".
+# If you publish at https://<user>.github.io/ (a repo named <user>.github.io), leave it empty.
+url: ""
+baseurl: "/drsoham"
+
+# Contact form: create a free form at https://formspree.io, then paste its ID here
+# (the part after /f/ in the endpoint, e.g. "xyzabcd"). Until then the form shows a notice instead.
+formspree_id: ""
+
+permalink: /blog/:title/
+timezone: Asia/Kolkata
+
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - preview-server.ps1

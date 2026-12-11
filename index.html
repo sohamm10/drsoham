@@ -1,0 +1,62 @@
+---
+layout: default
+title: Home
+---
+{% assign p = site.data.profile %}
+<section class="hero">
+  <p class="eyebrow">{{ p.tagline | join: ' · ' }}</p>
+  <h1>{{ p.name }}</h1>
+  <p class="lead">Homoeopathic doctor at {{ p.clinic_name }}.</p>
+</section>
+
+<section id="about" class="block">
+  <h2>About</h2>
+  {{ p.about | markdownify }}
+</section>
+
+<div class="split">
+  <section id="clinic" class="block">
+    <h2>Clinic</h2>
+    {{ p.clinic | markdownify }}
+  </section>
+  <section id="languages" class="block">
+    <h2>Languages</h2>
+    <ul class="pills">{% for l in p.languages %}<li>{{ l }}</li>{% endfor %}</ul>
+  </section>
+</div>
+
+<section id="research" class="block">
+  <h2>Research</h2>
+  {{ p.research | markdownify }}
+</section>
+
+<section id="blog" class="block">
+  <h2>Latest posts</h2>
+  <ul class="post-grid">
+    {% for post in site.posts limit: 3 %}{% include post-card.html post=post %}{% endfor %}
+  </ul>
+  <p><a class="more" href="{{ '/blog/' | relative_url }}">All posts →</a></p>
+</section>
+
+<section id="contact" class="block">
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <div><span class="k">Phone</span>{% if p.contact.phone != '' %}<span>{{ p.contact.phone }}</span>{% else %}<span class="ph">[add phone number]</span>{% endif %}</div>
+    <div><span class="k">Email</span>{% if p.contact.email != '' %}<span>{{ p.contact.email }}</span>{% else %}<span class="ph">[add email address]</span>{% endif %}</div>
+    <div><span class="k">Clinic address</span>{% if p.contact.address != '' %}<span>{{ p.contact.address }}</span>{% else %}<span class="ph">[add address]</span>{% endif %}</div>
+  </div>
+
+  {% if site.formspree_id and site.formspree_id != '' %}
+  <form class="form" action="https://formspree.io/f/{{ site.formspree_id }}" method="POST">
+    <h3>Send a message</h3>
+    <label>Your name<input name="name" required maxlength="100" autocomplete="name"></label>
+    <label>Email (so I can reply)<input type="email" name="email" maxlength="150" autocomplete="email"></label>
+    <label>Message<textarea name="message" required maxlength="4000" rows="5"></textarea></label>
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="hint">Please don't send urgent medical questions here. For an emergency, contact your local emergency services.</p>
+    <button type="submit" class="btn">Send message</button>
+  </form>
+  {% else %}
+  <p class="note">The contact form isn't set up yet. Add your Formspree form ID as <code>formspree_id</code> in <code>_config.yml</code> to turn it on.</p>
+  {% endif %}
+</section>

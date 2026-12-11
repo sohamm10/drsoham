@@ -1,0 +1,18 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+{% assign tags = site.tags | sort %}
+<section class="block">
+  <h1 class="page-title">Tags</h1>
+  <p class="tag-cloud">{% for t in tags %}<a class="tag" href="#{{ t[0] | slugify }}">#{{ t[0] }} <small>{{ t[1].size }}</small></a> {% endfor %}</p>
+</section>
+{% for t in tags %}
+<section class="block" id="{{ t[0] | slugify }}">
+  <h2>#{{ t[0] }}</h2>
+  <ul class="post-grid">
+    {% for post in t[1] %}{% include post-card.html post=post %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}

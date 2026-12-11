@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != '/' %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  {% assign p = site.data.profile %}
+  <div class="layout">
+    <aside class="side">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="mark" aria-hidden="true">{{ p.initials }}</span>
+        <span class="brand-text">
+          <span class="brand-name">{{ p.name }}</span>
+          <span class="brand-tag">{{ p.tagline | join: ' · ' }}</span>
+        </span>
+      </a>
+      <nav class="side-nav" aria-label="Main">
+        <a href="{{ '/' | relative_url }}#about"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' or page.layout == 'post' %} aria-current="page"{% endif %}>Blog</a>
+        <a href="{{ '/tags/' | relative_url }}"{% if page.url == '/tags/' %} aria-current="page"{% endif %}>Tags</a>
+        <a href="{{ '/' | relative_url }}#contact">Contact</a>
+      </nav>
+      <p class="side-foot">{{ p.clinic_name }}<br>{{ p.languages | join: ' · ' }}</p>
+    </aside>
+
+    <main class="content" id="main">
+      {{ content }}
+      <footer class="site-foot">© {{ p.name }} · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+---
+<section class="block">
+  <h1 class="page-title">Blog</h1>
+  <p class="lead">Notes for patients, and short readings from historical homoeopathic texts.</p>
+  <ul class="post-grid">
+    {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+  </ul>
+</section>

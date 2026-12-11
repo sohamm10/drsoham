@@ -1,0 +1,29 @@
+# Portfolio content. Edit here; it's used on the home page.
+# Text fields are Markdown: **bold**, *italic*, blank line between paragraphs.
+
+name: "Dr. Soham Maity"
+initials: "SM"
+tagline:
+  - "BHMS"
+  - "Registered Homoeopathic Doctor, India"
+
+about: |
+  I am a registered homoeopathic doctor in India and hold a Bachelor of Homoeopathic Medicine and Surgery (BHMS).
+
+clinic_name: "Dwijendra Homeo Clinic"
+clinic: |
+  I run **Dwijendra Homeo Clinic**.
+
+research: |
+  I am currently researching how homoeopathy may help different patients with diabetes mellitus, including the use of *Syzygium jambolanum*.
+
+languages:
+  - Bengali
+  - English
+  - Hindi
+
+# Leave empty to show a placeholder.
+contact:
+  phone: ""
+  email: ""
+  address: ""
