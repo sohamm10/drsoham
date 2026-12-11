@@ -117,19 +117,13 @@ code { font-family: Consolas, "Courier New", monospace; font-size: .9em; backgro
 }
 .brand { display: flex; align-items: center; gap: .8rem; color: inherit; text-decoration: none; }
 .mark {
-  flex: none; width: 50px; height: 50px; display: block; border-radius: 50%;
-  filter: drop-shadow(0 2px 3px rgba(0,0,0,.28));
+  flex: none; width: 64px; height: 36px; display: block;
+  color: var(--panel-ink); filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.35));
 }
-/* Seal logo: drawn in each theme's accent + surface colours, so it follows every theme */
-.seal { display: block; width: 100%; height: 100%; overflow: visible; }
-.seal-bg { fill: var(--accent); stroke: var(--panel-ink); stroke-opacity: .35; stroke-width: 1; }
-.seal-line, .seal-stroke { fill: none; stroke: var(--surface); }
-.seal-dots { opacity: .85; }
-.seal-ink { fill: var(--surface); }
-.seal-text { font-family: Georgia, "Times New Roman", serif; font-size: 18.5px; font-weight: 700; letter-spacing: .4px; }
-.seal-fine { transition: opacity .25s ease; }
-.brand:hover .mark { filter: drop-shadow(0 3px 6px rgba(0,0,0,.35)); }
-
+/* "SM" monogram: Cinzel Decorative Bold letters as SVG outlines (no web font needed), in each theme's sidebar ink */
+.sm-logo { display: block; width: 100%; height: 100%; overflow: visible; }
+.sm-logo path { fill: currentColor; }
+.brand:hover .mark { opacity: .85; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.25; }
 .brand-name { font-weight: 700; font-size: 1.05rem; }
 .brand-tag { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin-top: .3rem; font-size: .75rem; color: var(--panel-muted); }
@@ -358,7 +352,7 @@ code { font-family: Consolas, "Courier New", monospace; font-size: .9em; backgro
 #main:focus { outline: none; }
 body { overflow-anchor: none; } /* stops scroll anchoring from fighting the shrinking bar */
 .mark, .brand-name, .brand-tag, .side, .theme-picker, .side-nav a { transition: all .25s ease; }
-html.is-scrolled .mark { width: 38px; height: 38px; }
+html.is-scrolled .mark { width: 50px; height: 28px; }
 html.is-scrolled .brand-name { font-size: .95rem; }
 
 .to-top {
@@ -381,8 +375,7 @@ html.show-top .to-top { opacity: 1; visibility: visible; transform: none; }
     box-shadow: 0 2px 10px rgba(0,0,0,.18);
   }
   html.is-scrolled .side { padding: .45rem 1rem; gap: .35rem; }
-  html.is-scrolled .mark { width: 32px; height: 32px; }
-  html.is-scrolled .seal-fine { opacity: 0; } /* drop the finest detail when the logo is tiny */
+  html.is-scrolled .mark { width: 46px; height: 26px; }
   html.is-scrolled .brand-name { font-size: .9rem; }
   .brand-tag { max-height: 5em; overflow: hidden; }
   html.is-scrolled .brand-tag { max-height: 0; opacity: 0; }
