@@ -86,26 +86,52 @@ html[data-theme="noir"] {
   --radius: 0; --shadow: 0 20px 40px rgba(0,0,0,.8);
   --head-font: "Bodoni MT", Didot, "Times New Roman", serif; --body-font: Georgia, "Times New Roman", serif;
 }
-/* Typewriter Ledger (default): the Medicine Inventory's typewriter look. Typing paper with faint
-   blue ruled lines, near-black ink, firebrick red, square corners, Courier Prime + Special Elite. */
-html[data-theme="ledger"] {
-  --bg: #f4f1ea; --panel: #e6e1d4; --panel-ink: #222222; --panel-muted: #555555;
-  --surface: #fdfcf7; --ink: #222222; --muted: #5c5c5c; --line: #a3a3a3;
-  --accent: #b22222; --accent-soft: #f6e4de; --warm: #b22222; --warm-soft: #f6e4de;
-  --radius: 0; --shadow: 0 2px 0 rgba(0, 0, 0, .15);
-  --head-font: "Special Elite", "Courier New", monospace; --body-font: "Courier Prime", "Courier New", monospace;
+/* Typewriter (from Medicine Inventory, default). Values copied exactly from the Medicine Inventory's
+   style.css [data-theme=typewriter] block and the base rules it inherits there:
+   --bg #f4f1ea  --bg2 #e6e1d4  --card #fdfcf7  --ink #222  --muted #666  --accent #b22222
+   --line #999  --mark #ffef8a  --font "Courier Prime"  --head "Special Elite"  --radius 0
+   --shadow 0 2px 0 rgba(0,0,0,.15)  --texture blue rules every 28px  body 17px
+   h1: Special Elite, 2.8rem (2rem at <=640px), accent colour, uppercase, letter-spacing 4px
+   frame: 3px double rule, 8px bg2 ring + 1px rule ring; active tab: accent background, card text. */
+html[data-theme="mi-typewriter"] {
+  --bg: #f4f1ea; --panel: #fdfcf7; --panel-ink: #222; --panel-muted: #666; /* sidebar = the Medicine Inventory header, which sits on its card colour */
+  --surface: #fdfcf7; --ink: #222; --muted: #666; --line: #999;
+  --accent: #b22222; --accent-soft: #e6e1d4; --warm: #b22222; --warm-soft: #e6e1d4;
+  --radius: 0; --shadow: 0 2px 0 rgba(0,0,0,.15);
+  --head-font: "Special Elite", monospace; --body-font: "Courier Prime", monospace;
+  --mi-texture: repeating-linear-gradient(0deg, transparent 0 27px, rgba(100,140,200,.18) 27px 28px);
 }
-html[data-theme="ledger"] body { background: repeating-linear-gradient(0deg, transparent 0 27px, rgba(100, 140, 200, .18) 27px 28px), var(--bg); }
-html[data-theme="ledger"] .hero h1, html[data-theme="ledger"] .post-head h1, html[data-theme="ledger"] .page-title { text-transform: uppercase; letter-spacing: .1em; }
-html[data-theme="ledger"] .side { border-right: 1px solid #a3a3a3; }
-html[data-theme="ledger"] .side-nav a:hover { background: rgba(0, 0, 0, .06); }
-html[data-theme="ledger"] .side-nav a[aria-current="page"] { background: #222222; color: #fdfcf7; }
-html[data-theme="ledger"] .settings-btn { background: rgba(0, 0, 0, .03); border-color: rgba(0, 0, 0, .35); }
-html[data-theme="ledger"] .settings-btn:hover, html[data-theme="ledger"] .settings-btn[aria-expanded="true"] { background: rgba(0, 0, 0, .08); }
-html[data-theme="ledger"] .cred { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3px rgba(0, 0, 0, .18); }
-html[data-theme="ledger"] .role { --role-em: 22.4; }
-html[data-theme="ledger"] .block > h2::before { border-radius: 0; }
-@media (max-width: 820px) { html[data-theme="ledger"] .side { border-right: 0; border-bottom: 1px solid #a3a3a3; } }
+html[data-theme="mi-typewriter"] body { font-size: 1.0625rem; background: var(--bg); background-image: var(--mi-texture); }
+html[data-theme="mi-typewriter"] body .hero h1, html[data-theme="mi-typewriter"] body .post-head h1, html[data-theme="mi-typewriter"] body .page-title {
+  font-family: "Special Elite", monospace; font-size: 2.8rem; margin: 4px 0; color: #b22222; letter-spacing: 4px; text-transform: uppercase; font-weight: 700;
+}
+html[data-theme="mi-typewriter"] body .hero .eyebrow, html[data-theme="mi-typewriter"] body .hero .lead { font-style: italic; color: #666; letter-spacing: normal; text-transform: none; }
+html[data-theme="mi-typewriter"] .block > h2, html[data-theme="mi-typewriter"] .prose h2, html[data-theme="mi-typewriter"] .source h2, html[data-theme="mi-typewriter"] .books-cat {
+  font-family: "Special Elite", monospace; color: #b22222; letter-spacing: normal; text-transform: none; font-weight: 400;
+}
+html[data-theme="mi-typewriter"] .block > h2 { font-size: 1.35rem; }
+html[data-theme="mi-typewriter"] .block > h2::before { border-radius: 0; background: #b22222; }
+html[data-theme="mi-typewriter"] .block, html[data-theme="mi-typewriter"] .post-card, html[data-theme="mi-typewriter"] .res-card { border: 3px double #999; border-radius: 0; box-shadow: 0 2px 0 rgba(0,0,0,.15); }
+html[data-theme="mi-typewriter"] .post { background: #fdfcf7; border: 3px double #999; border-radius: 0; box-shadow: 0 0 0 8px #e6e1d4, 0 0 0 9px #999, 0 18px 40px rgba(0,0,0,.25); }
+html[data-theme="mi-typewriter"] .side { border-right: 2px solid #999; }
+html[data-theme="mi-typewriter"] .side-nav a { border-radius: 0; }
+html[data-theme="mi-typewriter"] .side-nav a:hover { background: transparent; filter: brightness(.93); }
+html[data-theme="mi-typewriter"] .side-nav a[aria-current="page"] { background: #b22222; color: #fdfcf7; font-family: "Special Elite", monospace; font-weight: 400; }
+html[data-theme="mi-typewriter"] .settings-btn { background: #f4f1ea; color: #222; border: 1px solid #999; border-radius: 0; }
+html[data-theme="mi-typewriter"] .settings-btn:hover { filter: brightness(.93); }
+html[data-theme="mi-typewriter"] .cred { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3px rgba(0,0,0,.18); }
+html[data-theme="mi-typewriter"] .label { border: 1px solid #b22222; color: #b22222; background: transparent; border-radius: 999px; font-size: .82rem; }
+html[data-theme="mi-typewriter"] .tag { font-size: .75rem; color: #666; text-transform: uppercase; letter-spacing: 1px; }
+html[data-theme="mi-typewriter"] .pills li { background: #f4f1ea; color: #222; border: 1px solid #999; border-radius: 0; }
+html[data-theme="mi-typewriter"] .res-btn, html[data-theme="mi-typewriter"] .btn { background: #b22222; color: #fdfcf7 !important; border: 1px solid #b22222; border-radius: 0; box-shadow: none; }
+html[data-theme="mi-typewriter"] mark { background: #ffef8a; color: inherit; padding: 0 1px; border-radius: 2px; }
+html[data-theme="mi-typewriter"] .prose blockquote, html[data-theme="mi-typewriter"] .note { background: #e6e1d4; border-left-color: #b22222; border-radius: 0; }
+html[data-theme="mi-typewriter"] .role { --role-em: 22.4; }
+@media (max-width: 820px) { html[data-theme="mi-typewriter"] .side { border-right: 0; border-bottom: 2px solid #999; } }
+@media (max-width: 640px) {
+  html[data-theme="mi-typewriter"] body .hero h1, html[data-theme="mi-typewriter"] body .post-head h1, html[data-theme="mi-typewriter"] body .page-title { font-size: 2rem; }
+  html[data-theme="mi-typewriter"] .post { box-shadow: 0 0 0 4px #e6e1d4, 0 0 0 5px #999, 0 10px 24px rgba(0,0,0,.2); }
+}
 /* Cobalt Dispensary: cobalt-blue medicine glass, white enamel labels, brass fittings */
 html[data-theme="cobalt"] {
   --bg: #eef2f7; --panel: #102a5c; --panel-ink: #f2f0e6; --panel-muted: #b7c3dc;
