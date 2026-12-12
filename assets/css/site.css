@@ -437,3 +437,11 @@ html[data-rs-contrast][data-paper] .rs-read { --p-ink: #000; --p-muted: #1f1f1f;
 /* Optional cover image on posts (set from the CMS) */
 .cover { margin: 0 0 1.6rem; }
 .cover img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; border-radius: 8px; box-shadow: 0 8px 22px -12px rgba(0,0,0,.35); }
+
+/* Best classic books post: category headings and book covers in the vintage card style */
+.prose .books-cat { margin: 2.2rem 0 .3rem; font-family: var(--head-font, inherit); font-size: 1.35rem; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: .3rem; scroll-margin-top: 6rem; }
+.prose .books-grid { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); margin-top: 1rem; }
+.books-grid .res-frame { aspect-ratio: 3 / 4; background: #f4efe3; }
+.books-grid .res-frame img { object-fit: contain; object-position: center; filter: sepia(.12) contrast(1.03); }
+.books-grid .res-desc { font-size: .9rem; }
+@media (max-width: 520px) { .prose .books-grid { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,97 @@
+# Classic English homoeopathy books for the "Best classic books" post.
+# Each book links to a scanned early edition on the Internet Archive; the image is its scanned title page.
+- category: "Organon & Philosophy"
+  intro: "The foundations: what homoeopathy is, how its founders reasoned, and how a case is taken."
+  books:
+    - id: b3135452x_0002
+      title: "Organon of Medicine"
+      author: "Samuel Hahnemann"
+      edition: "6th edition, tr. William Boericke, 1922"
+      why: "The founding text of homoeopathy. Its 291 numbered aphorisms set out Hahnemann's principles, how to take a case and how medicines are prepared. Every later homoeopathic book builds on it."
+    - id: chronicdisease00hahn
+      title: "The Chronic Diseases"
+      author: "Samuel Hahnemann"
+      edition: "tr. Louis H. Tafel, 1896"
+      why: "Hahnemann's theory of chronic, long-standing illness (the 'miasms', above all psora). Essential for understanding how later homoeopaths thought about chronic cases."
+    - id: lecturesonhomoe00kentgoog
+      title: "Lectures on Homoeopathic Philosophy"
+      author: "James Tyler Kent"
+      edition: "first published 1900"
+      why: "Kent explains the Organon lecture by lecture, including case-taking and the 'unprejudiced observer'. Clear, forceful and still widely studied by students."
+    - id: homopathyscience00dunh
+      title: "Homoeopathy, the Science of Therapeutics"
+      author: "Carroll Dunham"
+      edition: "1877"
+      why: "Collected papers and lectures by one of the most respected 19th-century American homoeopaths, on the principles and practice of homoeopathy."
+
+- category: "Materia Medica"
+  intro: "Descriptions of remedies: from Hahnemann's own provings to compact references used every day."
+  books:
+    - id: materiamedicapu00dudggoog
+      title: "Materia Medica Pura"
+      author: "Samuel Hahnemann"
+      edition: "tr. R. E. Dudgeon, 1880"
+      why: "Hahnemann's own records of provings: the symptoms observed when healthy volunteers took each medicine. The primary source behind most later materia medicas."
+    - id: in.ernet.dli.2015.458552
+      title: "Lectures on Homoeopathic Materia Medica"
+      author: "James Tyler Kent"
+      edition: "1st edition, 1904"
+      why: "Kent's lectures describe each remedy as a whole picture of a person, in a vivid teaching style that makes remedies memorable."
+    - id: pocketmanualhom00boergoog
+      title: "Pocket Manual of Homoeopathic Materia Medica"
+      author: "William Boericke"
+      edition: "3rd edition, 1906"
+      why: "A compact one-volume reference to hundreds of remedies, with a repertory added. One of the most used quick references in homoeopathy."
+    - id: keynotescharact00alle
+      title: "Keynotes and Characteristics"
+      author: "H. C. Allen"
+      edition: "1898"
+      why: "Short summaries of the most characteristic symptoms of the leading remedies, with comparisons. Ideal for study and revision."
+    - id: b20409497
+      title: "Leaders in Homoeopathic Therapeutics"
+      author: "E. B. Nash"
+      edition: "1899"
+      why: "Concise, practical sketches of the leading remedies, drawn from Nash's own practice, with helpful comparisons between similar remedies."
+    - id: adictionaryprac01unkngoog
+      title: "A Dictionary of Practical Materia Medica"
+      author: "John Henry Clarke"
+      edition: "1900–1902"
+      why: "A large multi-volume work covering a very wide range of remedies, including their sources and clinical notes. A standard reference for less common remedies."
+    - id: guidingsymptomso00heri
+      title: "The Guiding Symptoms of Our Materia Medica"
+      author: "Constantine Hering"
+      edition: "from 1879"
+      why: "Hering's encyclopaedic ten-volume collection of symptoms gathered from provings and clinical records. A deep reference for detailed study."
+    - id: clinicalmateria00farr
+      title: "A Clinical Materia Medica"
+      author: "E. A. Farrington"
+      edition: "1908 edition"
+      why: "Lectures given at the Hahnemann Medical College of Philadelphia that compare remedies within their natural families, which helps in telling similar remedies apart."
+
+- category: "Repertory"
+  intro: "Symptom indexes used to find the remedies that match a case."
+  books:
+    - id: b20416234_001
+      title: "Repertory of the Homoeopathic Materia Medica"
+      author: "James Tyler Kent"
+      edition: "1897"
+      why: "Kent's Repertory: a large index of symptoms arranged by region of the body. It remains the basis of many later repertories and repertory software."
+    - id: 100889133.nlm.nih.gov
+      title: "Therapeutic Pocket Book"
+      author: "C. von Bönninghausen"
+      edition: "ed. T. F. Allen, 1891"
+      why: "Bönninghausen's compact repertory, notable as the first to grade remedies by the strength of their relationship to each symptom."
+
+- category: "Therapeutics & Practice of Medicine"
+  intro: "Clinical guides arranged by disease and condition."
+  books:
+    - id: homoeopathicther00lili
+      title: "Homoeopathic Therapeutics"
+      author: "Samuel Lilienthal"
+      edition: "1879"
+      why: "A guide arranged by disease and condition, listing remedies and their indications for each. A classic reference for clinical practice."
+    - id: practicalhomeop00dewegoog
+      title: "Practical Homoeopathic Therapeutics"
+      author: "W. A. Dewey"
+      edition: "1901"
+      why: "A concise guide arranged by disease that gives the leading remedies for each condition briefly, in an easy-to-use format."

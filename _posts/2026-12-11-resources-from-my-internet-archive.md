@@ -21,6 +21,18 @@ These are the files I've uploaded to my Internet Archive account, [archive.org/d
   </div>
 </article>
 
+<article class="res-feature">
+  <div class="res-frame">
+    <img src="https://archive.org/download/b3135452x_0002/page/title_w300.jpg" alt="" loading="lazy" width="300" height="400">
+  </div>
+  <div class="res-body">
+    <p class="res-by">Hahnemann · Kent · Boericke · Allen · Nash · and more</p>
+    <h3><a class="res-main" href="{{ '/blog/best-classic-homoeopathy-books/' | relative_url }}">Best classic homoeopathy books ({% assign n = 0 %}{% for g in site.data.books %}{% assign n = n | plus: g.books.size %}{% endfor %}{{ n }})</a></h3>
+    <p class="res-desc">Classic English books by the stalwarts, grouped into Organon &amp; philosophy, materia medica, repertory and therapeutics, each free to read online.</p>
+    <span class="res-cta" aria-hidden="true">Browse the books →</span>
+  </div>
+</article>
+
 <div class="res-grid">
 {% for r in site.data.resources %}
   <article class="res-card">
