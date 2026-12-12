@@ -56,7 +56,7 @@
 
   function apply() {
     // theme
-    setAttr('data-theme', S.theme !== C.defaultTheme, S.theme);
+    root.setAttribute('data-theme', S.theme); // always marked, so any theme (not only the base look) can be the default
     // font: load only the chosen family (or the site's default pair)
     var f = byId(C.fonts, S.font);
     fontLink('rs-font', f.href ? GF + f.href + '&display=swap' : '');

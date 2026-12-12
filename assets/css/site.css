@@ -86,6 +86,26 @@ html[data-theme="noir"] {
   --radius: 0; --shadow: 0 20px 40px rgba(0,0,0,.8);
   --head-font: "Bodoni MT", Didot, "Times New Roman", serif; --body-font: Georgia, "Times New Roman", serif;
 }
+/* Typewriter Ledger (default): the Medicine Inventory's typewriter look. Typing paper with faint
+   blue ruled lines, near-black ink, firebrick red, square corners, Courier Prime + Special Elite. */
+html[data-theme="ledger"] {
+  --bg: #f4f1ea; --panel: #e6e1d4; --panel-ink: #222222; --panel-muted: #555555;
+  --surface: #fdfcf7; --ink: #222222; --muted: #5c5c5c; --line: #a3a3a3;
+  --accent: #b22222; --accent-soft: #f6e4de; --warm: #b22222; --warm-soft: #f6e4de;
+  --radius: 0; --shadow: 0 2px 0 rgba(0, 0, 0, .15);
+  --head-font: "Special Elite", "Courier New", monospace; --body-font: "Courier Prime", "Courier New", monospace;
+}
+html[data-theme="ledger"] body { background: repeating-linear-gradient(0deg, transparent 0 27px, rgba(100, 140, 200, .18) 27px 28px), var(--bg); }
+html[data-theme="ledger"] .hero h1, html[data-theme="ledger"] .post-head h1, html[data-theme="ledger"] .page-title { text-transform: uppercase; letter-spacing: .1em; }
+html[data-theme="ledger"] .side { border-right: 1px solid #a3a3a3; }
+html[data-theme="ledger"] .side-nav a:hover { background: rgba(0, 0, 0, .06); }
+html[data-theme="ledger"] .side-nav a[aria-current="page"] { background: #222222; color: #fdfcf7; }
+html[data-theme="ledger"] .settings-btn { background: rgba(0, 0, 0, .03); border-color: rgba(0, 0, 0, .35); }
+html[data-theme="ledger"] .settings-btn:hover, html[data-theme="ledger"] .settings-btn[aria-expanded="true"] { background: rgba(0, 0, 0, .08); }
+html[data-theme="ledger"] .cred { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3px rgba(0, 0, 0, .18); }
+html[data-theme="ledger"] .role { --role-em: 22.4; }
+html[data-theme="ledger"] .block > h2::before { border-radius: 0; }
+@media (max-width: 820px) { html[data-theme="ledger"] .side { border-right: 0; border-bottom: 1px solid #a3a3a3; } }
 /* Cobalt Dispensary: cobalt-blue medicine glass, white enamel labels, brass fittings */
 html[data-theme="cobalt"] {
   --bg: #eef2f7; --panel: #102a5c; --panel-ink: #f2f0e6; --panel-muted: #b7c3dc;

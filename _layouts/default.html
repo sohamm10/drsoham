@@ -7,20 +7,22 @@
   <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/reader.css' | relative_url }}">
   <script>
     window.READER_CONFIG = {
       key: 'drsoham-settings',
       legacyThemeKey: 'drsoham-theme',
-      defaultTheme: 'clinic',
+      defaultTheme: 'ledger',
       lineHeight: 1.65,
       fontVars: ['--body-font'],
       fontFallback: '"Segoe UI", system-ui, sans-serif',
       defaultFontHref: '',
       dysFont: { family: 'Atkinson Hyperlegible', href: 'family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400' },
       themes: [
-        { id: 'clinic', label: 'Clinic (default)', sw: ['#f6f8f7', '#0f3d3a', '#0e7c6b', '#17201f'] },
+        { id: 'ledger', label: 'Typewriter Ledger (default)', sw: ['#f4f1ea', '#e6e1d4', '#b22222', '#222222'] },
+        { id: 'clinic', label: 'Clinic', sw: ['#f6f8f7', '#0f3d3a', '#0e7c6b', '#17201f'] },
         { id: 'typewriter', label: 'Old Paper & Typewriter', sw: ['#efe6d2', '#3b3126', '#8c2f1f', '#2b2620'] },
         { id: 'newspaper', label: 'Old Newspaper', sw: ['#e9e6dd', '#151515', '#6b6b6b', '#151515'] },
         { id: 'apothecary', label: 'Sepia Apothecary', sw: ['#f1e2c4', '#24180e', '#6b3e1a', '#3a2414'] },
