@@ -1,0 +1,45 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+{%- assign p = site.data.profile -%}
+{%- capture home_text -%}{{ p.name }} {{ p.tagline | join: ' ' }} {{ p.about }} {{ p.clinic_name }} {{ p.clinic }} {{ p.research }} {{ p.languages | join: ' ' }}{%- endcapture -%}
+{%- capture recorder_text -%}The Homoeopathic Recorder, Boericke & Tafel. Scanned editions: {% for e in site.data.recorder %}{{ e.years }} {% endfor %}. Read online or download each PDF.{%- endcapture -%}
+[
+  {
+    "title": {{ p.name | append: " — Home" | jsonify }},
+    "url": {{ '/' | relative_url | jsonify }},
+    "type": "Page",
+    "date": "",
+    "tags": "about clinic research languages contact",
+    "text": {{ home_text | markdownify | strip_html | normalize_whitespace | jsonify }}
+  },
+  {
+    "title": "The Homoeopathic Recorder: {{ site.data.recorder.size }} editions",
+    "url": {{ '/resources/homoeopathic-recorder/' | relative_url | jsonify }},
+    "type": "Page",
+    "date": "",
+    "tags": "resources recorder journal pdf",
+    "text": {{ recorder_text | normalize_whitespace | jsonify }}
+  },
+  {
+    "title": "Tags",
+    "url": {{ '/tags/' | relative_url | jsonify }},
+    "type": "Page",
+    "date": "",
+    "tags": "tags",
+    "text": {% capture tag_text %}{% for t in site.tags %}{{ t[0] }} {% endfor %}{% endcapture %}{{ tag_text | strip | jsonify }}
+  }
+  {%- for post in site.posts -%},
+  {
+    "title": {{ post.title | jsonify }},
+    "url": {{ post.url | relative_url | jsonify }},
+    "type": {% if post.label == 'historical' %}"Historical text"{% elsif post.label == 'sample' %}"Sample post"{% else %}"Post"{% endif %},
+    "date": {{ post.date | date: '%-d %b %Y' | jsonify }},
+    "tags": {{ post.tags | join: ' ' | jsonify }},
+    "summary": {{ post.summary | default: '' | jsonify }},
+    "text": {{ post.content | strip_html | normalize_whitespace | truncate: 12000, '' | jsonify }}
+  }
+  {%- endfor %}
+]
