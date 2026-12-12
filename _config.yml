@@ -10,9 +10,9 @@ lang: en
 url: ""
 baseurl: "/drsoham"
 
-# Contact form: create a free form at https://formspree.io, then paste its ID here
-# (the part after /f/ in the endpoint, e.g. "xyzabcd"). Until then the form shows a notice instead.
-formspree_id: ""
+# Contact form: messages go through FormSubmit (formsubmit.co) to this address.
+# The first message sends a one-time activation email there; confirm it to start receiving messages.
+contact_form_email: "drsohamsclinic@gmail.com"
 
 permalink: /blog/:title/
 timezone: Asia/Kolkata

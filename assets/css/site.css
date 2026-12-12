@@ -563,3 +563,19 @@ html[data-theme="mi-typewriter"] .sx-panel { border: 3px double #999; border-rad
   .sx-bar { padding: max(.6rem, env(safe-area-inset-top)) .7rem .6rem .9rem; }
   .sx-input { font-size: 1.05rem; }
 }
+/* ---------- Contact: clinic email, Send email button, form thank-you ---------- */
+.contact-email { color: var(--accent); font-weight: 600; overflow-wrap: anywhere; }
+.contact-actions { margin: 0 0 1.2rem; }
+.btn-mail { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; color: var(--surface) !important; background: var(--accent); border: 1px solid var(--accent); }
+.btn-mail:hover { filter: brightness(1.08); }
+.btn-mail:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.form-thanks {
+  margin: 0 0 1rem; padding: .8rem 1rem; border-left: 4px solid var(--accent);
+  background: var(--accent-soft); color: var(--ink); border-radius: 0 var(--radius) var(--radius) 0; font-weight: 600;
+}
+.form-thanks[hidden] { display: none; }
+html[data-theme="mi-typewriter"] .btn-mail { border-radius: 0; }
+html[data-theme="mi-typewriter"] .form-thanks { background: #e6e1d4; border-radius: 0; }
+/* Readable in every theme: button text in the card colour, contact boxes on the theme's light tint */
+.btn { color: var(--surface); }
+.contact-grid > div { background: var(--accent-soft); color: var(--ink); }.contact-grid .k, .contact-grid .ph { color: var(--ink); }
